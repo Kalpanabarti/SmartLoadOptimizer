@@ -1,0 +1,8 @@
+version: "3.9"
+
+services:
+  smartload:
+    build: .
+    container_name: smartload
+    ports:
+      - "8080:8080"

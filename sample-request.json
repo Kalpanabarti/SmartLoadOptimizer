@@ -1,0 +1,31 @@
+{
+  "truck": {
+    "id": "truck-123",
+    "maxWeightLbs": 44000,
+    "maxVolumeCuft": 3000
+  },
+  "orders": [
+    {
+      "id": "ord-001",
+      "payoutCents": 250000,
+      "weightLbs": 18000,
+      "volumeCuft": 1200,
+      "origin": "Los Angeles, CA",
+      "destination": "Dallas, TX",
+      "pickupDate": "2025-12-05",
+      "deliveryDate": "2025-12-09",
+      "hazmat": false
+    },
+    {
+      "id": "ord-002",
+      "payoutCents": 180000,
+      "weightLbs": 12000,
+      "volumeCuft": 900,
+      "origin": "Los Angeles, CA",
+      "destination": "Dallas, TX",
+      "pickupDate": "2025-12-04",
+      "deliveryDate": "2025-12-10",
+      "hazmat": false
+    }
+  ]
+}
